@@ -1,0 +1,6 @@
+{
+  "name": "SIPRESA Desa — Sistem Presensi & LHKP Perangkat Desa",
+  "description": "Aplikasi absensi digital, laporan hasil kinerja perangkat desa (LHKP), dan rekap presensi bulanan berbasis pemerintahan desa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
